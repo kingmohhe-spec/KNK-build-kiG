@@ -5,7 +5,7 @@ const BRANCHES = [
   'Dayizenza',
   'Dwarsloop',
   'Elukwatini',
-  'Kwamhlanga',
+  'Moratiwa',
   'Numbi',
   'White River',
 ];

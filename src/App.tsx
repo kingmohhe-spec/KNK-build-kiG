@@ -183,7 +183,7 @@ function App() {
     { name: 'Dwarsloop', region: 'Mpumalanga' },
     { name: 'Dayizenza', region: 'Mpumalanga' },
     { name: 'Elukwatini', region: 'Mpumalanga' },
-    { name: 'Kwamhlanga', region: 'Mpumalanga' },
+    { name: 'Moratiwa', region: 'Mpumalanga' },
     { name: 'Numbi', region: 'Mpumalanga' },
     { name: 'White River', region: 'Mpumalanga', isHeadOffice: true }
   ];
@@ -519,7 +519,7 @@ function App() {
                 Reaching Two Decades of Building Excellence
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                For over 16 years, KNK Builders has been Mpumalanga's trusted partner for quality hardware and building materials. What started as a single store has grown into a network of branches serving contractors, businesses, and homeowners across the region — from Dayizenza and Dwarsloop to Elukwatini, Kwamhlanga, and Numbi.
+                For over 16 years, KNK Builders has been Mpumalanga's trusted partner for quality hardware and building materials. What started as a single store has grown into a network of branches serving contractors, businesses, and homeowners across the region — from Dayizenza and Dwarsloop to Elukwatini, Moratiwa, and Numbi.
                 
 
 We believe in more than just supplying materials. Our team is built on years of hands-on knowledge, so whether you're a contractor sourcing for a big project or a homeowner tackling a weekend fix, you'll find the right products and the right advice, every time.
@@ -1002,7 +1002,7 @@ We believe in more than just supplying materials. Our team is built on years of 
               >
                 <option value="">Select a branch</option>
                 <option value="Dwarsloop">Dwarsloop</option>
-                <option value="Kwamhlanga">Kwamhlanga</option>
+                <option value="Moratiwa">Moratiwa</option>
                 <option value="Elukwatini">Elukwatini</option>
                 <option value="Numbi">Numbi</option>
                 <option value="Dayizenza">Dayizenza</option>
